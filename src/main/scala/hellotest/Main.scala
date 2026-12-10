@@ -1,6 +1,6 @@
 package hellotest
 
-import mainargs.{main, arg, ParserForMethods, Flag}
+import mainargs.{main, arg, ParserForMethods}
 
 object Main:
 
